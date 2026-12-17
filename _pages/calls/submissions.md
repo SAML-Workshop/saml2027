@@ -1,24 +1,24 @@
 ---
 title: Call for Papers
-description: "Submit registered reports or short papers to SAML 2027. Mandatory abstracts are due December 16, 2026; papers are due December 20, 2026."
+description: "Submit a registered report or short paper to SAML 2027 by December 20, 2026 (AoE). No prior abstract submission is required."
 layout: single
 permalink: /calls/submissions
 toc: true
 toc_sticky: true
 toc_icon: "cog"
 cfp_glance:
-  - label: "Abstract due (mandatory)"
-    value: "Dec 16, 2026"
   - label: "Paper due"
-    value: "Dec 20, 2026"
+    value: "Dec 20, 2026 (AoE)"
   - label: "Notification"
     value: "Jan 19, 2027"
   - label: "Camera-ready"
     value: "Jan 29, 2027"
 ---
 
-**Theme for 2027: Software Architecture Meets Agentic AI**
+**Prior abstract submission is no longer required.** You can [submit your paper via EasyChair](https://easychair.org/my/conference?conf=icsa2027) until **December 20, 2026 at 11:59 pm Anywhere on Earth (AoE)**.
 {: .notice--info}
+
+**Theme for 2027: Software Architecture Meets Agentic AI**
 
 The International Workshop on Software Architecture and Machine Learning (SAML) brings together researchers and practitioners working at the intersection of software architecture and modern ML techniques, including classical ML, LLMs, GenAI, and agentic AI. The workshop covers both software architecture for machine learning (SA4ML) and machine learning for software architecture (ML4SA). This year, we especially welcome work on foundation-model-based, LLM-based, and agentic systems.
 
@@ -73,7 +73,7 @@ SAML 2027 does **not** solicit full research papers. We aim for submissions that
 
 ## Submission and Review
 
-ICSA 2027 uses [EasyChair](https://easychair.org/my/conference?conf=icsa2027) for submissions. The opening of the SAML 2027 track and track-selection instructions will be announced here. For questions in the meantime, please contact the [organizing committee]({{ '/organization/' | relative_url }}).
+[Submit your registered report or short paper via EasyChair](https://easychair.org/my/conference?conf=icsa2027). For questions, please contact the [organizing committee]({{ '/organization/' | relative_url }}).
 
 Submissions must follow the [IEEE conference proceedings format](https://www.ieee.org/conferences/publishing/templates.html) and use a **single-anonymous** review process, where author identities are visible to reviewers. Each submission will receive at least three reviews.
 
@@ -92,8 +92,7 @@ All accepted papers will be published in the ICSA Companion proceedings and appe
 
 <table class="news-table dates-table" aria-label="Submission deadlines">
   <tbody>
-    <tr><th scope="row">Abstract submission (mandatory)</th><td>Dec 16, 2026</td></tr>
-    <tr><th scope="row">Paper submission</th><td>Dec 20, 2026</td></tr>
+    <tr><th scope="row"><strong>Paper submission</strong></th><td><strong>Dec 20, 2026 (AoE)</strong></td></tr>
     <tr><th scope="row">Notification of acceptance</th><td>Jan 19, 2027</td></tr>
     <tr><th scope="row">Camera-ready submission</th><td>Jan 29, 2027</td></tr>
     <tr><th scope="row">Workshop date</th><td>Mar 8 or 9, 2027 (exact date to be announced)</td></tr>

@@ -24,8 +24,7 @@ The 2027 theme is **Software Architecture Meets Agentic AI**. We especially welc
 
 <table class="news-table dates-table" aria-label="Important dates">
   <tbody>
-    <tr><th scope="row">Abstract submission (mandatory)</th><td>Dec 16, 2026</td></tr>
-    <tr><th scope="row">Paper submission</th><td>Dec 20, 2026</td></tr>
+    <tr><th scope="row"><strong>Paper submission</strong></th><td><strong>Dec 20, 2026 (AoE)</strong></td></tr>
     <tr><th scope="row">Notification of acceptance</th><td>Jan 19, 2027</td></tr>
     <tr><th scope="row">Camera-ready submission</th><td>Jan 29, 2027</td></tr>
     <tr><th scope="row">Author registration</th><td>See the <a href="https://conf.researchr.org/home/icsa-2027">ICSA 2027 website</a></td></tr>
@@ -37,7 +36,7 @@ The 2027 theme is **Software Architecture Meets Agentic AI**. We especially welc
 
 <table class="news-table" aria-label="Workshop news">
   <tbody>
-    <tr><th scope="row"><time datetime="2026-09-24">2026-09-24</time></th><td>Abstract submission is <strong>mandatory</strong> and due on Dec 16, 2026.</td></tr>
+    <tr><th scope="row"><time datetime="2026-12-17">2026-12-17</time></th><td><strong>Prior abstract submission is no longer required.</strong> We welcome paper submissions until <strong>December 20, 2026 (AoE)</strong>, even if you have not previously submitted an abstract. <a href="https://easychair.org/my/conference?conf=icsa2027">Submit via EasyChair</a>.</td></tr>
     <tr><th scope="row"><time datetime="2026-06-19">2026-06-19</time></th><td>The SAML 2027 theme is <strong>Software Architecture Meets Agentic AI</strong>, covering both architecture for agentic AI and agentic AI for architecture.</td></tr>
     <tr><th scope="row"><time datetime="2026-06-19">2026-06-19</time></th><td>The SAML 2027 website is online.</td></tr>
   </tbody>
