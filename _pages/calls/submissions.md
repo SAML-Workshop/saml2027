@@ -73,13 +73,15 @@ SAML 2027 does **not** solicit full research papers. We aim for submissions that
 
 ## Submission and Review
 
-[Submit your registered report or short paper via EasyChair](https://easychair.org/my/conference?conf=icsa2027). For questions, please contact the [organizing committee]({{ '/organization/' | relative_url }}).
+Submit your registered report or short paper via [EasyChair](https://easychair.org/my/conference?conf=icsa2027), selecting "6th International Workshop on Software Architecture and Machine Learning (SAML)" as the track. For questions, please contact the [organizing committee]({{ '/organization/' | relative_url }}).
 
 Submissions must follow the [IEEE conference proceedings format](https://www.ieee.org/conferences/publishing/templates.html) and use a **single-anonymous** review process, where author identities are visible to reviewers. Each submission will receive at least three reviews.
 
 All submissions must be original work and must not have been previously published or be under consideration elsewhere. Artifacts, if any, can be shared through repositories such as [Zenodo](https://zenodo.org/) or [Figshare](https://figshare.com/) and linked from the paper.
 
 Under the [ICSA 2027 workshop rules](https://conf.researchr.org/track/icsa-2027/icsa-2027-workshops), the author list cannot be changed after submission, and SAML organizers cannot submit papers to SAML.
+
+For questions, please contact the [organizing committee]({{ '/organization/' | relative_url }}).
 
 ## Proceedings
 
